@@ -15,14 +15,14 @@ const otherKits = computed(() => frameworkKeys.filter((key) => key !== props.fra
 const inBundle = computed(() => plans['all-kits'].frameworks.includes(props.framework));
 const ctaText = computed(() =>
   inBundle.value
-    ? `The ${kit.value.title} is ${formatPrice(kit.value.price)}, paid once, or get all four kits for ${formatPrice(site.bundlePrice)}. You keep access for life and get weekly updates.`
-    : `The ${kit.value.title} is ${formatPrice(kit.value.price)}, paid once. You keep access for life and get weekly updates.`,
+    ? `The ${kit.value.title} is ${formatPrice(kit.value.price)}, paid once, or get all four kits for ${formatPrice(site.bundlePrice)}. You keep access for life, get major updates first and bug fixes every week.`
+    : `The ${kit.value.title} is ${formatPrice(kit.value.price)}, paid once. You keep access for life, get major updates first and bug fixes every week.`,
 );
 const included = computed(() => [
   'The full Laravel + ' + kit.value.name + ' source code',
   'Access to the ' + kit.value.repoName + ' repository',
-  'Weekly updates, pushed to that repository',
-  'Pest feature tests, with Larastan and Pint already set up',
+  'Major updates first and weekly fixes, pushed to that repository',
+  'Pest feature tests for every feature (over 220), with Larastan and Pint already set up',
   kit.value.translationsNote,
   'Documentation for the backend and the ' + kit.value.name + ' frontend',
 ]);

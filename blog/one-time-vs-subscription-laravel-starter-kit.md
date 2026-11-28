@@ -27,7 +27,7 @@ You pay once and get updates for as long as the product is maintained. As of Nov
 - [SaaSykit](https://saasykit.com): "Pay once, build unlimited projects", with lifetime updates on every plan.
 - [Larafast](https://larafast.com/pricing): one-time fee, "no recurring license fees", lifetime updates on its product cards.
 - [JetShip](https://demos.themeselection.com/jetship-laravel-starter-kit/): one-time lifetime licenses with lifetime updates.
-- SaaS Laravel: one-time payment, lifetime access to the private repository, weekly updates.
+- SaaS Laravel: one-time payment, lifetime access to the private repository, major updates first and weekly bug fixes.
 
 The catch is in the word "lifetime". It means the product's lifetime, not yours. A lifetime promise is only worth as much as the vendor's track record, so look at how often updates have actually shipped.
 
@@ -144,8 +144,8 @@ It depends on the kit. SaaS Laravel allows unlimited projects for you or your cl
 
 ## Where SaaS Laravel fits
 
-SaaS Laravel is a one-time payment from $49 for one kit or $139 for all four, with lifetime access to the private repository, weekly updates and unlimited projects. You get database-per-tenant [multi-tenancy](/docs/core/multi-tenancy.html), Fortify auth, roles and invitations in [Vue](/kits/vue.html), [React](/kits/react.html), [Svelte](/kits/svelte.html) or [Livewire](/kits/livewire.html).
+SaaS Laravel is a one-time payment from $49 for one kit or $139 for all four, with lifetime access to the private repository, major updates first, weekly bug fixes and unlimited projects. You get database-per-tenant [multi-tenancy](/docs/core/multi-tenancy.html), Fortify auth, roles and invitations in [Vue](/kits/vue.html), [React](/kits/react.html), [Svelte](/kits/svelte.html) or [Livewire](/kits/livewire.html).
 
 It's not the cheapest option: the official kits and Wave are free. And it doesn't include billing (the [Stripe billing guide](/blog/laravel-saas-stripe-billing.html) shows how to add it), so if you want subscriptions in the box, a kit that bundles them may be better value for you. Compare the options in our [Laravel SaaS starter kits comparison](/blog/best-laravel-saas-starter-kits.html), and see the [pricing page](/pricing.html) for current prices.
 
-<BlogPostCta title="Pay once, keep the updates" text="SaaS Laravel is a one-time payment with lifetime repository access, weekly updates and unlimited projects. Pick one kit or all four." />
+<BlogPostCta title="Pay once, keep the updates" text="SaaS Laravel is a one-time payment with lifetime repository access, major updates first, weekly bug fixes and unlimited projects. Pick one kit or all four." />

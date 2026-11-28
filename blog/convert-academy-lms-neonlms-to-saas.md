@@ -186,6 +186,6 @@ Create two tenants in Pest, add a course and an enrolled student to one, and che
 
 ## Build your LMS platform on SaaS Laravel
 
-SaaS Laravel gives an LMS platform the tenant parts up front: a database, subdomain and storage per academy, tenant-aware queues, Fortify auth, roles, menus and 17 languages. Your agent ports the courses on top, and you review each phase. Kits are a one-time purchase from $49 with weekly updates; see [pricing](/pricing.html).
+SaaS Laravel gives an LMS platform the tenant parts up front: a database, subdomain and storage per academy, tenant-aware queues, Fortify auth, roles, menus and 17 languages. Your agent ports the courses on top, and you review each phase. Kits are a one-time purchase from $49, with major updates first and weekly bug fixes; see [pricing](/pricing.html).
 
 <BlogPostCta title="A database and storage per academy" text="SaaS Laravel gives every tenant its own database, files and queued jobs, with auth, roles and menus in Vue, React, Svelte or Livewire, so your agent can focus on the LMS." />

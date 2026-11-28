@@ -31,7 +31,7 @@ We make SaaS Laravel, so read this with that in mind. Every fact about another p
 
 So you can compare like with like: SaaS Laravel is four Laravel 13 starter kits with one shared backend. You choose Vue, React or Svelte on Inertia, or Livewire. Each tenant gets its own database and subdomain through stancl/tenancy. Sign-in with two-factor and passkeys, roles and permissions, and invitations are built in.
 
-It doesn't include billing, an admin panel built on Filament or Nova, an API, or a landing page. It's a one-time payment with lifetime access and weekly updates. The [buyer's guide](/blog/laravel-saas-starter-kit.html) covers it in full.
+It doesn't include billing, an admin panel built on Filament or Nova, an API, or a landing page. It's a one-time payment with lifetime access, major updates first and weekly bug fixes. The [buyer's guide](/blog/laravel-saas-starter-kit.html) covers it in full.
 
 If any of those gaps is a deal-breaker, one of the options below is likely a better fit.
 

@@ -95,9 +95,9 @@ A few workspace settings are managed from the central app: the workspace status,
     <span class="intro-card-title">Typed frontend</span>
     <span class="intro-card-text">Laravel Wayfinder route functions, plus TypeScript types generated from <code>spatie/laravel-data</code> classes. Vue, React and Svelte kits.</span>
   </a>
-  <a class="intro-card" href="/docs/reference/packages.html">
-    <span class="intro-card-title">Tooling</span>
-    <span class="intro-card-text">Pest 5, Larastan, Pint and the Laravel Boost AI guidelines and skills in every kit. ESLint and Prettier in the Vue, React and Svelte kits.</span>
+  <a class="intro-card" href="/docs/core/testing.html">
+    <span class="intro-card-title">Tests and tooling</span>
+    <span class="intro-card-text">Pest 5 feature tests for every feature (over 220 per kit), Larastan, Pint and the Laravel Boost AI guidelines and skills in every kit. Vite+ checks in the Vue, React and Svelte kits.</span>
   </a>
 </div>
 

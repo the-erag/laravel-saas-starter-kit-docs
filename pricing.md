@@ -1,6 +1,6 @@
 ---
 title: "Laravel SaaS Starter Kit Pricing: Pay Once"
-description: "Laravel SaaS starter kits: Vue $55, React $69, Svelte $59 or Livewire $49, or all four for $139. One-time payment, lifetime access and weekly updates."
+description: "Laravel SaaS starter kits: Vue $55, React $69, Svelte $59 or Livewire $49, or all four for $139. One-time payment, lifetime access, major updates first."
 layout: page
 sidebar: false
 aside: false

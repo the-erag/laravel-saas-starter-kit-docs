@@ -54,7 +54,7 @@ SaaS Laravel gives you a production-ready starting point for multi-tenant SaaS a
 ## Purchase
 
 - [Starter Kit Repository Access](https://saas-laravel.com/docs/purchase/repository-access.html): How your GitHub account is invited to the starter kit repository after a GitHub Sponsors payment, and how to clone the private repository.
-- [Weekly Starter Kit Updates](https://saas-laravel.com/docs/purchase/updates.html): Weekly updates are pushed to your kit repository. Set the kit as your upstream remote and merge updates into your own project when you are ready.
+- [Starter Kit Updates and Bug Fixes](https://saas-laravel.com/docs/purchase/updates.html): Major updates ship to your kit repository first, small fixes every week. Set the kit as your upstream remote and merge updates into your own project when you are ready.
 
 ## Reference
 

@@ -1,6 +1,6 @@
 ---
 title: "Laravel Livewire SaaS Starter Kit"
-description: "Laravel SaaS starter kit with Livewire 4, Flux UI and Alpine.js: database-per-tenant multi-tenancy, auth, roles, permissions. $49 one-time, weekly updates."
+description: "Laravel SaaS starter kit with Livewire 4, Flux UI and Alpine.js: database-per-tenant multi-tenancy, auth, roles. $49 one-time, major updates first."
 layout: page
 sidebar: false
 aside: false

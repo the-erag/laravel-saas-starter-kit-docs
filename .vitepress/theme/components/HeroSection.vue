@@ -44,7 +44,7 @@ const scrollToSection = (event: MouseEvent, id: string) => {
           </a>
           <a class="sl-btn sl-btn--secondary sl-btn--lg" href="#preview" @click="scrollToSection($event, 'preview')">See it live</a>
         </div>
-        <p class="hero-note"><span>One-time payment</span> · <span>Lifetime access</span> · <span>Weekly updates</span></p>
+        <p class="hero-note"><span>One-time payment</span> · <span>Lifetime access</span> · <span>Major updates first</span> · <span>Weekly fixes</span></p>
         <a class="hero-tree-link" href="#customize">
           <SlIcon name="code" :size="15" />
           See the folder structure and how easy it is to customize

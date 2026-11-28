@@ -75,7 +75,7 @@ Wave facts as of November 2026, from [devdojo.com/wave](https://devdojo.com/wave
 
 Wave costs nothing and the MIT license lets you do almost anything with the code. That's hard to beat if budget is the main constraint, or if you want to read every line before you commit.
 
-SaaS Laravel is a one-time payment per kit. As of November 2026 it's $49 for Livewire, $55 for Vue, $59 for Svelte, $69 for React, or $139 for all four. That gets you lifetime access to the private repository and weekly updates. You can use it in unlimited projects, for yourself or clients, but you can't resell or publish the source. There are no refunds, because the source code is delivered on payment.
+SaaS Laravel is a one-time payment per kit. As of November 2026 it's $49 for Livewire, $55 for Vue, $59 for Svelte, $69 for React, or $139 for all four. That gets you lifetime access to the private repository, major updates first and weekly bug fixes. You can use it in unlimited projects, for yourself or clients, but you can't resell or publish the source. There are no refunds, because the source code is delivered on payment.
 
 ### Billing
 

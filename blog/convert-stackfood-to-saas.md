@@ -226,6 +226,6 @@ The panels alone are days to weeks of review, depending on how many modules you 
 
 ## Start your delivery SaaS
 
-StackFood already solves the hard marketplace parts, and the conversion keeps those rules intact while giving every delivery business its own database. The kit adds sign-in, roles, menus, 17 languages and tenant-aware files and queues, so the agent can focus on orders, zones and payouts. It's a one-time purchase from $49 with weekly updates; see the [pricing page](/pricing.html).
+StackFood already solves the hard marketplace parts, and the conversion keeps those rules intact while giving every delivery business its own database. The kit adds sign-in, roles, menus, 17 languages and tenant-aware files and queues, so the agent can focus on orders, zones and payouts. It's a one-time purchase from $49, with major updates first and weekly bug fixes; see the [pricing page](/pricing.html).
 
 <BlogPostCta title="One database per delivery business" text="SaaS Laravel gives every tenant its own database, with roles, menus, languages and tenant-aware queues built in. Port the StackFood panels onto it with your AI agent, one phase at a time." />

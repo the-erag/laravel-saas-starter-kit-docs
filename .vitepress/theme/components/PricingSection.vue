@@ -20,8 +20,8 @@ withDefaults(defineProps<{ primary?: boolean }>(), { primary: false });
         :title="primary ? 'Laravel SaaS Starter Kit Pricing' : 'One-time pricing, no subscription'"
         :lead="
           primary
-            ? 'Pick the Laravel SaaS starter kit for your frontend: Vue, React, Svelte or Livewire. Every kit includes the same multi-tenant Laravel 13 backend with authentication, roles and permissions. You pay once, keep lifetime access and get every weekly update.'
-            : 'One payment gets you lifetime access to your kit\'s repository, and every weekly update that lands in it.'
+            ? 'Pick the Laravel SaaS starter kit for your frontend: Vue, React, Svelte or Livewire. Every kit includes the same multi-tenant Laravel 13 backend with authentication, roles and permissions. You pay once, keep lifetime access, and get major updates first and bug fixes every week.'
+            : 'One payment gets you lifetime access to your kit\'s repository, and every update that lands in it: major updates first, small fixes every week.'
         "
       />
       <div class="plans">
@@ -45,7 +45,7 @@ withDefaults(defineProps<{ primary?: boolean }>(), { primary: false });
           </p>
           <ul class="sl-checklist plan-list">
             <li><SlIcon name="infinity" :size="16" class="plan-check" /><b>Lifetime access</b></li>
-            <li><SlIcon name="refresh" :size="16" class="plan-check" /><b>Weekly updates</b></li>
+            <li><SlIcon name="refresh" :size="16" class="plan-check" /><b>Major updates first, weekly fixes</b></li>
             <li v-for="benefit in plans[key].benefits" :key="benefit">
               <SlIcon name="check" :size="16" class="plan-check" />{{ benefit }}
             </li>

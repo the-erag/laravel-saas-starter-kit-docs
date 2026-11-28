@@ -1,6 +1,6 @@
 ---
 title: "Svelte Starter Kit Pricing ($59 One-Time)"
-description: "Get the Laravel Svelte SaaS starter kit for a one-time $59 payment: full source code, lifetime repository access and weekly updates. No subscription."
+description: "Get the Laravel Svelte SaaS starter kit for a one-time $59 payment: full source code, lifetime access, major updates first, weekly fixes."
 layout: page
 sidebar: false
 aside: false

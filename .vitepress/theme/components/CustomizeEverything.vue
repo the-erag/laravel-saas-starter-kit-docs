@@ -229,13 +229,13 @@ const steps = computed(() => [
   { comment: '# 1. Clone your kit from its private repository', lines: [`git clone https://github.com/the-erag/saas-laravel-starter-kit-${framework.value}.git my-saas`, 'cd my-saas'] },
   { comment: '# 2. Keep the kit as upstream, push to your own repo', lines: ['git remote rename origin upstream', 'git remote add origin git@github.com:your-org/my-saas.git'] },
   { comment: '# 3. Install and run', lines: ['composer install && npm install', 'cp .env.example .env && php artisan key:generate', 'php artisan migrate --seed', 'composer run dev'] },
-  { comment: '# Later: pull the weekly updates', lines: ['git fetch upstream && git merge upstream/main'] },
+  { comment: '# Later: pull the latest updates', lines: ['git fetch upstream && git merge upstream/main'] },
 ]);
 
 const points = [
   { title: 'Full source code', text: 'Nothing is hidden inside a package. Every file in this tree is yours to open and edit.' },
   { title: 'Your own repository', text: 'Push the code to your private repository as origin and build your product on top of it.' },
-  { title: 'Updates with one merge', text: 'Keep the kit as upstream and merge the weekly updates when you are ready.' },
+  { title: 'Updates with one merge', text: 'Keep the kit as upstream and merge the updates when you are ready.' },
 ];
 </script>
 

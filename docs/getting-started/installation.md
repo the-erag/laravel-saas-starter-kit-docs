@@ -44,7 +44,7 @@ cd livewire
 :::
 
 ::: tip Keep updates easy
-Rename the kit remote to `upstream` right away and push to your own repository as `origin`. Weekly updates are then a simple merge. See [Updates](/docs/purchase/updates).
+Rename the kit remote to `upstream` right away and push to your own repository as `origin`. Updates are then a simple merge. See [Updates](/docs/purchase/updates).
 
 ```bash
 git remote rename origin upstream
@@ -108,5 +108,5 @@ Now open `APP_URL` (for example `http://vue.test`) and sign in as a [seeded user
 <RelatedPages :links="[
   { text: 'Local development', link: '/docs/getting-started/local-development', desc: 'The full first run, step by step.' },
   { text: 'Configuration', link: '/docs/getting-started/configuration', desc: 'What each .env key and config file does.' },
-  { text: 'Updates', link: '/docs/purchase/updates', desc: 'Pull weekly updates into your copy.' },
+  { text: 'Updates', link: '/docs/purchase/updates', desc: 'Pull kit updates into your copy.' },
 ]" />

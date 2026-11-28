@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-Only the live website at [saas-laravel.com](https://saas-laravel.com) and the latest version of each SaaS Laravel starter kit receive security fixes. Weekly updates are pushed to the kit repositories, so please update to the latest version before reporting.
+Only the live website at [saas-laravel.com](https://saas-laravel.com) and the latest version of each SaaS Laravel starter kit receive security fixes. Major updates are pushed to the kit repositories as soon as they're ready and small fixes every week, so please update to the latest version before reporting.
 
 | Component | Supported |
 | --- | --- |

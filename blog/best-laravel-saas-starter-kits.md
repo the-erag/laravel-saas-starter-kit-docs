@@ -77,7 +77,7 @@ The [Tenancy for Laravel boilerplate](https://tenancyforlaravel.com/saas-boilerp
 
 [SaaS Laravel](/) is our kit. It's four Laravel 13 kits with one shared backend: Vue, React or Svelte on Inertia v3, or Livewire 4 with Flux UI. It uses stancl/tenancy in multi-database mode, so each tenant gets its own database and subdomain, managed from a central app. It adds Fortify auth with passkeys, Spatie roles and permissions, invitations and 17 languages. Tenants can later get their own [custom domains](/blog/laravel-tenant-custom-domains.html) too.
 
-It doesn't include billing (our [Stripe billing guide](/blog/laravel-saas-stripe-billing.html) shows how to add it), an HTTP API or a landing page builder. Admin screens are built in the kit's own frontend, not Filament. It's a one-time payment with lifetime repository access and weekly updates.
+It doesn't include billing (our [Stripe billing guide](/blog/laravel-saas-stripe-billing.html) shows how to add it), an HTTP API or a landing page builder. Admin screens are built in the kit's own frontend, not Filament. It's a one-time payment with lifetime repository access, major updates first and weekly bug fixes.
 
 ## Laravel SaaS starter kits compared
 
@@ -93,7 +93,7 @@ Checked on each product's own site or repository in November 2026. "Check site" 
 | **Tenancy for Laravel** | Paid, one-time; Enterprise tier above $60k revenue | Tailwind, Alpine, some Livewire | Laravel Nova (licence sold separately) | Database per tenant | Cashier Stripe | 12 |
 | **JetShip** | Paid, one-time, lifetime updates | Livewire | Filament | Check site | Stripe, Lemon Squeezy | Check site |
 | **Electrik** | Free, MIT | Livewire 4 | Custom `/ops` console | Teams | Stripe (Cashier) | 12 or 13 |
-| **SaaS Laravel** | Paid, one-time, weekly updates | Vue, React, Svelte (Inertia) or Livewire | Built in the kit's frontend | Database per tenant | Not included | 13 |
+| **SaaS Laravel** | Paid, one-time, major updates first, weekly fixes | Vue, React, Svelte (Inertia) or Livewire | Built in the kit's frontend | Database per tenant | Not included | 13 |
 
 What "updates" and "license" mean differs a lot. We work through it, with totals over one to three years, in [one-time vs subscription starter kits](/blog/one-time-vs-subscription-laravel-starter-kit.html).
 

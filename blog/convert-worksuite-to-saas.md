@@ -183,6 +183,6 @@ Write Pest tests that create two tenants, add records to one, and assert the oth
 
 ## Where SaaS Laravel fits
 
-SaaS Laravel gives Worksuite's features a new home: a database per company, Fortify auth, roles and permissions, database-driven menus and 17 languages, in a Laravel 13 codebase with guidelines for AI agents. You still review every phase and add billing. Kits are a one-time purchase from $49 with weekly updates; see the [pricing page](/pricing.html).
+SaaS Laravel gives Worksuite's features a new home: a database per company, Fortify auth, roles and permissions, database-driven menus and 17 languages, in a Laravel 13 codebase with guidelines for AI agents. You still review every phase and add billing. Kits are a one-time purchase from $49, with major updates first and weekly bug fixes; see the [pricing page](/pricing.html).
 
 <BlogPostCta title="A database per company, ready to build on" text="SaaS Laravel gives you database-per-tenant multi-tenancy, Fortify auth, roles, permissions and menus in Vue, React, Svelte or Livewire, so your agent ports Worksuite's features instead of the plumbing." />

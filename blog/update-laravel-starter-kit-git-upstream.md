@@ -154,7 +154,7 @@ Cherry-picking is handy, but keep in mind that the same commit comes in again wi
 
 Most of the pain comes from editing the kit's own files. So the biggest habit is to add rather than edit: build new features in new files, folders or modules instead of changing the kit's core files. A [modular Laravel architecture](/blog/modular-laravel-architecture.html) makes that feel natural. The same goes for your own translations, config and permissions, which can live in new files wherever the kit supports it.
 
-Merge often, too. A weekly update touches a handful of files, while skipping six months turns it into one large, risky merge.
+Merge often, too. A small update touches a handful of files, while skipping six months turns it into one large, risky merge.
 
 Two smaller habits help when conflicts do happen. Keep a short list of the kit files you changed on purpose, so you can judge each conflict quickly. And commit generated files consistently, then always regenerate them after a merge rather than hand-editing their conflicts.
 
@@ -180,6 +180,6 @@ Yes. `git cherry-pick <commit>` applies a single commit from `upstream/main`. I'
 
 ## How SaaS Laravel delivers updates
 
-Each [SaaS Laravel](/) kit lives in its own private GitHub repository, and updates are pushed to its `main` branch every week. The docs suggest exactly the setup above: clone into a `vue`, `react` or `svelte` folder, rename the kit remote to `upstream`, push your project to your own `origin`, then merge updates on a `kit-update` branch. The [updates guide](/docs/purchase/updates.html) lists the commands to run after each merge, including tenant migrations and the code generators, and the [release notes](/releases.html) show what changed. Cloning is explained in [repository access](/docs/purchase/repository-access.html).
+Each [SaaS Laravel](/) kit lives in its own private GitHub repository, and major updates are pushed to its `main` branch as soon as they're ready, with small fixes every week. The docs suggest exactly the setup above: clone into a `vue`, `react` or `svelte` folder, rename the kit remote to `upstream`, push your project to your own `origin`, then merge updates on a `kit-update` branch. The [updates guide](/docs/purchase/updates.html) lists the commands to run after each merge, including tenant migrations and the code generators, and the [release notes](/releases.html) show what changed. Cloning is explained in [repository access](/docs/purchase/repository-access.html).
 
-<BlogPostCta title="Weekly updates you merge with Git" text="SaaS Laravel is a one-time purchase with lifetime access and weekly updates pushed to your kit repository, ready to merge as your upstream." />
+<BlogPostCta title="Updates you merge with Git" text="SaaS Laravel is a one-time purchase with lifetime access, and major updates and weekly fixes pushed to your kit repository, ready to merge as your upstream." />

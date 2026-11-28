@@ -38,7 +38,7 @@ const columns: { title: string; links: { text: string; href: string; external?: 
     links: [
       { text: 'How to Pay', href: '/how-to-pay.html' },
       { text: 'Repository Access', href: '/docs/purchase/repository-access.html' },
-      { text: 'Weekly Updates', href: '/docs/purchase/updates.html' },
+      { text: 'Updates', href: '/docs/purchase/updates.html' },
       { text: 'License', href: '/license.html' },
     ],
   },

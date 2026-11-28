@@ -20,7 +20,7 @@ Source of [saas-laravel.com](https://saas-laravel.com): the product website and 
 | Frontend | Vue 3.5, React 19 or Svelte 5 with TypeScript, Tailwind CSS v4 and shadcn components |
 | Quality | Pest, Larastan, Pint, ESLint, Prettier and Laravel Boost |
 
-Vue is **$55**, React **$69**, Svelte **$59** and Livewire **$49**, or **$139** for all four (save $93) — a one-time payment with lifetime access and weekly updates.
+Vue is **$55**, React **$69**, Svelte **$59** and Livewire **$49**, or **$139** for all four (save $93) — a one-time payment with lifetime access, major updates first and weekly bug fixes.
 
 ## Tech stack
 

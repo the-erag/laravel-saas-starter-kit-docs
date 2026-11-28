@@ -68,7 +68,7 @@ export const site = {
   url: 'https://saas-laravel.com',
   title: 'Laravel SaaS Starter Kits for Vue, React, Svelte & Livewire',
   description:
-    'Laravel 13 SaaS starter kits for Vue, React, Svelte and Livewire with database-per-tenant multi-tenancy, auth, roles and permissions. Lifetime access, weekly updates.',
+    'Laravel 13 SaaS starter kits for Vue, React, Svelte and Livewire with database-per-tenant multi-tenancy, auth, roles and permissions. Lifetime access, major updates first.',
   themeColor: '#4f46e5',
   sponsorUrl: 'https://github.com/sponsors/eramitgupta',
   githubProfile: githubOwner,
@@ -94,8 +94,8 @@ export const site = {
   demoVideoUrl: '',
   bundlePrice: prices.bundle,
   kitPriceFrom: Math.min(prices.vue, prices.react, prices.svelte, prices.livewire),
-  paymentNote: 'One-time payment · Lifetime access · Weekly updates included · No recurring subscription',
-  accessNote: 'Lifetime access with weekly updates.',
+  paymentNote: 'One-time payment · Lifetime access · Major updates first, weekly fixes · No recurring subscription',
+  accessNote: 'Lifetime access. Major updates ship first, small fixes every week.',
   googleSiteVerification: 'U0WTb7Bs263WPTVwQx1JmXhsou5IPxtsBNVhBX2GpFQ',
 };
 
@@ -540,11 +540,11 @@ export const includedFeatures: { title: string; text: string; points: string[] }
   },
   {
     title: 'Testing & tooling',
-    text: 'Pest feature tests, Larastan, Pint, ESLint and Prettier are set up, along with Laravel Boost guidelines and skills for AI coding agents.',
+    text: 'Every feature has Pest feature tests, over 220 per kit. Larastan, Pint and Vite+ checks are set up, along with Laravel Boost guidelines and skills for AI coding agents.',
     points: [
-      'Pest feature tests for the backend',
+      'Pest feature tests for every feature, over 220 per kit',
       'Larastan static analysis and Pint formatting',
-      'ESLint and Prettier for the frontend',
+      'Vite+ (Oxlint and Oxfmt) for the frontend',
       'Type checking with vue-tsc, tsc or svelte-check',
       'A GitHub Actions workflow runs the test suite',
       'Laravel Boost guidelines and skills for AI coding agents',
@@ -581,7 +581,7 @@ export const paymentFaqs: { question: string; answer: string }[] = [
   },
   {
     question: 'How often are updates released?',
-    answer: 'Weekly. We push updates to the kit repositories, and you pull them into your project whenever you\'re ready.',
+    answer: 'Major updates are pushed to the kit repositories as soon as they\'re ready, and small fixes and bug fixes every week. You pull them into your project whenever you\'re ready.',
   },
   {
     question: 'How do I get repository access?',

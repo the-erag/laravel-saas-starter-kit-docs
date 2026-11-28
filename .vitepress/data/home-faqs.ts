@@ -57,7 +57,7 @@ export const homeFaqs: HomeFaq[] = [
   {
     question: 'How do I pay and get access to the code?',
     answer:
-      'You pay once through GitHub Sponsors. As soon as the payment goes through, your GitHub account gets an invitation to the private kit repository, and you keep access, including every weekly update. There’s no subscription. See [how to pay](/how-to-pay.html).',
+      'You pay once through GitHub Sponsors. As soon as the payment goes through, your GitHub account gets an invitation to the private kit repository, and you keep access, including every update: major updates first, small fixes every week. There’s no subscription. See [how to pay](/how-to-pay.html).',
   },
   {
     question: 'Can I use the kit for client projects?',

@@ -5,8 +5,8 @@ import SlIcon, { type IconName } from './SlIcon.vue';
 const steps: { icon: IconName; title: string; text: string }[] = [
   {
     icon: 'wrench',
-    title: 'Improvements every week',
-    text: 'We ship fixes, new features and dependency upgrades to Vue, React, Svelte and Livewire at the same time.',
+    title: 'Major updates first',
+    text: 'New features, official Laravel changes and dependency upgrades ship to Vue, React, Svelte and Livewire as soon as they\'re ready. Small fixes and bug fixes follow every week.',
   },
   {
     icon: 'refresh',
@@ -25,9 +25,9 @@ const steps: { icon: IconName; title: string; text: string }[] = [
   <section class="sl-section sl-section--muted">
     <div class="sl-container">
       <SectionHeading
-        eyebrow="Weekly updates"
+        eyebrow="Updates"
         title="A starter kit that keeps improving"
-        lead="Your purchase includes lifetime access to the repository and every weekly update we push to it. No renewal, no subscription."
+        lead="Your purchase includes lifetime access to the repository and every update we push to it: major updates first, small fixes and bug fixes every week. No renewal, no subscription."
       />
       <ol class="steps">
         <li v-for="(step, index) in steps" :key="step.title" class="sl-card step">
@@ -38,7 +38,7 @@ const steps: { icon: IconName; title: string; text: string }[] = [
         </li>
       </ol>
       <p class="note">
-        <SlIcon name="calendar" :size="16" /> We publish updates every week.
+        <SlIcon name="calendar" :size="16" /> Major updates ship first. Small fixes and bug fixes every week.
         <a class="sl-link" href="/docs/purchase/updates.html">How updates work →</a>
       </p>
     </div>

@@ -233,6 +233,6 @@ It depends on how many modules you keep. POS and inventory alone is days of revi
 
 ## Build your Stocky SaaS
 
-The hardest part of this conversion, rebuilding the screens, is also the part where you'll be glad to have one frontend instead of two. The kit gives you tenant databases, roles, menus, 17 languages and tenant-aware files and queues, so the agent can spend its time on Stocky's features. It's a one-time purchase from $49 with weekly updates; see the [pricing page](/pricing.html).
+The hardest part of this conversion, rebuilding the screens, is also the part where you'll be glad to have one frontend instead of two. The kit gives you tenant databases, roles, menus, 17 languages and tenant-aware files and queues, so the agent can spend its time on Stocky's features. It's a one-time purchase from $49, with major updates first and weekly bug fixes; see the [pricing page](/pricing.html).
 
 <BlogPostCta title="Give every store its own database" text="SaaS Laravel brings database-per-tenant multi-tenancy, roles, menus and languages in Vue, React, Svelte or Livewire. Rebuild Stocky's screens on it with your AI agent, one module at a time." />

@@ -24,7 +24,7 @@ Access to your kit's private repository on your GitHub account, and a local clon
 
 ## What you get
 
-You get the full source of the kit: the Laravel backend and the frontend for your framework. Access is lifetime, weekly updates go to the same repository, and there's no subscription.
+You get the full source of the kit: the Laravel backend and the frontend for your framework. Access is lifetime, updates go to the same repository (major updates first, small fixes every week), and there's no subscription.
 
 <DocSteps>
 
@@ -83,6 +83,6 @@ To clone a private repository over HTTPS, Git has to authenticate with GitHub. U
 
 <RelatedPages :links="[
   { text: 'Installation', link: '/docs/getting-started/installation', desc: 'Install and configure the kit you just cloned.' },
-  { text: 'Updates', link: '/docs/purchase/updates', desc: 'Pull the weekly kit updates into your project.' },
+  { text: 'Updates', link: '/docs/purchase/updates', desc: 'Pull kit updates into your project.' },
   { text: 'FAQ', link: '/docs/reference/faq#purchase-and-access', desc: 'Pricing, payment and access questions.' },
 ]" />

@@ -1,11 +1,11 @@
 ---
 title: "Release Notes: Laravel SaaS Kit Updates"
-description: "Release notes for the SaaS Laravel starter kits: features, improvements and fixes shipped to the Vue, React, Svelte and Livewire kits in weekly updates."
+description: "Release notes for the SaaS Laravel starter kits: features, improvements and fixes for Vue, React, Svelte and Livewire. Major updates first, fixes weekly."
 ---
 
 # Release Notes
 
-What's new, improved and fixed in the SaaS Laravel starter kits. We push updates to your kit repository every week. To bring them into your project, see [Updates](/docs/purchase/updates).
+What's new, improved and fixed in the SaaS Laravel starter kits. Major updates are pushed to your kit repository as soon as they're ready, and small fixes and bug fixes every week. To bring them into your project, see [Updates](/docs/purchase/updates).
 
 <!--
 Every release is a card for one kit, newest first. A change that ships to all three kits gets a card per kit.
@@ -26,28 +26,55 @@ Improved, Fixed or Removed, and describe anything buyers must do in words as the
 
 <ReleaseFilter />
 
-<ReleaseCard kit="livewire" version="Unreleased">
+<ReleaseCard kit="livewire" version="0.0.3" date="29 November 2026">
 
 - Added tenancy tests: creating a tenant (its domain, database and first admin user), field validation on the create tenant page, and sign-in checks that keep central and tenant accounts apart.
+- Changed Vite+ to version 1.8, as in the latest official Laravel Livewire starter kit.
+- Improved the security settings: once the password confirmation expires, every action asks for the password again, and recovery codes only load when you open them.
+- Fixed the hidden headings on the settings pages: they are now level 2 headings, so screen readers find one main heading per page.
+- Fixed email addresses on profile updates: they are now saved in lowercase, matching how Fortify signs people in.
+- Changed cache locks to their own storage folder and trailing-slash redirects to a permanent 308 redirect, as in the official kit.
+- Added feature tests for tenant management (list, edit and delete with its database), domains and their settings, sign-in features per domain, tenant invitations, maintenance mode and suspended workspaces, users and user invitations, permissions, roles, menus, notifications, language, appearance and passkeys, plus layout settings and resending the verification email.
+- After updating, run npm install.
 
 </ReleaseCard>
 
-<ReleaseCard kit="vue" version="Unreleased">
+<ReleaseCard kit="vue" version="1.5.2" date="29 November 2026">
 
 - Added tenancy tests: creating a tenant (its domain, database and first admin user), field validation on the create form, and sign-in checks that keep central and tenant accounts apart.
 - Fixed production deploys (for example on Laravel Cloud or Forge) failing during composer install with a "TypeScriptTransformerApplicationServiceProvider not found" error. The TypeScript type generator is now only loaded when the development packages are installed.
+- Changed linting and formatting to Vite+ (Oxlint and Oxfmt) instead of ESLint and Prettier, as in the latest official Laravel starter kit. The check and check:fix scripts replace the old lint scripts.
+- Improved the look with the official kit's new OKLCH color palette and a consistent focus outline.
+- Fixed inputs with autofocus: they get focus again after you move between pages.
+- Fixed email addresses on profile updates: they are now saved in lowercase, matching how Fortify signs people in.
+- Changed cache locks to their own storage folder and trailing-slash redirects to a permanent 308 redirect, as in the official kit.
+- Added feature tests for tenant management (list, edit and delete with its database), domains and their settings, sign-in features per domain, tenant invitations, maintenance mode and suspended workspaces, users and user invitations, permissions, roles, menus, notifications, language, appearance and passkeys, plus layout settings.
+- After updating, run npm install, and use npm run check:fix (or composer lint) where you used npm run lint:fix before.
 
 </ReleaseCard>
 
-<ReleaseCard kit="react" version="Unreleased">
+<ReleaseCard kit="react" version="1.5.2" date="29 November 2026">
 
 - Fixed production deploys (for example on Laravel Cloud or Forge) failing during composer install with a "TypeScriptTransformerApplicationServiceProvider not found" error. The TypeScript type generator is now only loaded when the development packages are installed.
+- Changed linting and formatting to Vite+ (Oxlint and Oxfmt) instead of ESLint and Prettier, as in the latest official Laravel starter kit. The check and check:fix scripts replace the old lint scripts.
+- Changed the React Compiler to run through Oxc instead of the Babel plugin, as in the official kit.
+- Fixed email addresses on profile updates: they are now saved in lowercase, matching how Fortify signs people in.
+- Changed cache locks to their own storage folder and trailing-slash redirects to a permanent 308 redirect, as in the official kit.
+- Added feature tests for tenant management (list, edit and delete with its database), domains and their settings, sign-in features per domain, tenant invitations, maintenance mode and suspended workspaces, users and user invitations, permissions, roles, menus, notifications, language, appearance and passkeys.
+- After updating, run npm install, and use npm run check:fix (or composer lint) where you used npm run lint:fix before.
 
 </ReleaseCard>
 
-<ReleaseCard kit="svelte" version="Unreleased">
+<ReleaseCard kit="svelte" version="1.5.2" date="29 November 2026">
 
 - Fixed production deploys (for example on Laravel Cloud or Forge) failing during composer install with a "TypeScriptTransformerApplicationServiceProvider not found" error. The TypeScript type generator is now only loaded when the development packages are installed.
+- Changed linting and formatting to Vite+ (Oxlint and Oxfmt) instead of ESLint and Prettier, as in the latest official Laravel starter kit. The check and check:fix scripts replace the old lint scripts.
+- Improved the look with the official kit's new OKLCH color palette and a consistent focus outline.
+- Changed the icons to the official Lucide package for Svelte. A few icons were renamed upstream and may look slightly different.
+- Fixed email addresses on profile updates: they are now saved in lowercase, matching how Fortify signs people in.
+- Changed cache locks to their own storage folder and trailing-slash redirects to a permanent 308 redirect, as in the official kit.
+- Added feature tests for tenant management (list, edit and delete with its database), domains and their settings, sign-in features per domain, tenant invitations, maintenance mode and suspended workspaces, users and user invitations, permissions, roles, menus, notifications, language, appearance and passkeys.
+- After updating, run npm install, and use npm run check:fix (or composer lint) where you used npm run lint:fix before.
 
 </ReleaseCard>
 

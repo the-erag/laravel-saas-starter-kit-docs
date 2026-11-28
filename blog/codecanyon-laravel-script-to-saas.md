@@ -174,6 +174,6 @@ If one exists and does what you need, it's the quicker route. Convert to SaaS La
 
 ## Start your SaaS
 
-Turning a script into a SaaS is real work, and the review is the part you can't skip. The kit takes the multi-tenant groundwork off the list: a database per customer, sign-in, roles, menus, 17 languages, and tenant-aware files and queues. It's a one-time purchase from $49 with weekly updates. See the [pricing page](/pricing.html).
+Turning a script into a SaaS is real work, and the review is the part you can't skip. The kit takes the multi-tenant groundwork off the list: a database per customer, sign-in, roles, menus, 17 languages, and tenant-aware files and queues. It's a one-time purchase from $49, with major updates first and weekly bug fixes. See the [pricing page](/pricing.html).
 
 <BlogPostCta title="A multi-tenant base for your script" text="SaaS Laravel gives every customer their own database, with auth, roles, menus and languages ready. Point your AI agent at it and port your script one module at a time." />

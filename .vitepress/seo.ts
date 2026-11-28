@@ -569,7 +569,7 @@ export const writeLlmsFiles = async (srcDir: string, outDir: string, docsSidebar
     '',
     `> ${site.description}`,
     '',
-    `${site.name} sells four Laravel SaaS starter kits with the same Laravel 13 SaaS features: Vue 3.5, React 19 or Svelte 5 with Inertia v3, TypeScript, Tailwind CSS v4 and shadcn components, or Livewire 4 with Blade, Alpine.js and Flux UI. The kits cost ${kitPriceList}, and all four kits together cost $${site.bundlePrice}, as a one-time payment through GitHub Sponsors with lifetime access and weekly updates. Repository access is granted automatically after payment.`,
+    `${site.name} sells four Laravel SaaS starter kits with the same Laravel 13 SaaS features: Vue 3.5, React 19 or Svelte 5 with Inertia v3, TypeScript, Tailwind CSS v4 and shadcn components, or Livewire 4 with Blade, Alpine.js and Flux UI. The kits cost ${kitPriceList}, and all four kits together cost $${site.bundlePrice}, as a one-time payment through GitHub Sponsors with lifetime access, major updates first and weekly bug fixes. Repository access is granted automatically after payment.`,
     '',
     'Key features: database-per-tenant multi-tenancy (stancl/tenancy), subdomain identification, per-domain app name, language and auth features, Laravel Fortify authentication with two-factor and passkeys, Spatie roles and permissions, queued user invitations, global maintenance mode and workspace suspension, 17 languages, database-driven menus, sidebar or header layouts, Pest tests, Larastan, Pint and Laravel Boost.',
     '',

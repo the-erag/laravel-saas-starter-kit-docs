@@ -1,11 +1,11 @@
 ---
-title: "Weekly Starter Kit Updates"
-description: "Weekly updates are pushed to your kit repository. Set the kit as your upstream remote and merge updates into your own project when you are ready."
+title: "Starter Kit Updates and Bug Fixes"
+description: "Major updates ship to your kit repository first, small fixes every week. Set the kit as your upstream remote and merge updates when you are ready."
 ---
 
 # Updates
 
-Your purchase includes **lifetime access with weekly updates**. You pay once. There's no subscription. This page shows how to bring those updates into your own project.
+Your purchase includes **lifetime access with every update**: major updates ship as soon as they're ready, and small fixes and bug fixes every week. You pay once. There's no subscription. This page shows how to bring those updates into your own project.
 
 <KeyIdea>
 
@@ -15,9 +15,9 @@ Keep the kit as the `upstream` remote and your own repository as `origin`. Pulli
 
 ## How updates are delivered
 
-<FlowDiagram label="How updates are delivered" :nodes="['Weekly updates', 'Your kit repository (`main`)', 'Your `upstream/main`', 'Merge into your project']" />
+<FlowDiagram label="How updates are delivered" :nodes="['Major updates and weekly fixes', 'Your kit repository (`main`)', 'Your `upstream/main`', 'Merge into your project']" />
 
-- Updates are pushed weekly to your kit repository (`saas-laravel-starter-kit-vue`, `-react`, `-svelte` or `-livewire`).
+- Major updates are pushed to your kit repository (`saas-laravel-starter-kit-vue`, `-react`, `-svelte` or `-livewire`) as soon as they're ready. Small fixes and bug fixes are pushed every week.
 - The `main` branch always has the latest version.
 - The [Release Notes](/releases) page lists what changed in each update.
 - To get notified, watch the repository on GitHub (**Watch → Custom → Releases/All activity**).

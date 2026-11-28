@@ -30,6 +30,7 @@ import ReadyToBuild from './components/ReadyToBuild.vue';
 import SiteFooter from './components/SiteFooter.vue';
 import TechStack from './components/TechStack.vue';
 import ThreeFrameworksOneBackend from './components/ThreeFrameworksOneBackend.vue';
+import TestedEveryFeature from './components/TestedEveryFeature.vue';
 import WeeklyUpdates from './components/WeeklyUpdates.vue';
 import CompareColumns from './components/doc/CompareColumns.vue';
 import DocDone from './components/doc/DocDone.vue';
@@ -85,6 +86,7 @@ export default {
     app.component('PaymentGateway', PaymentGateway);
     app.component('PrivateRepoNotice', PrivateRepoNotice);
     app.component('TestimonialsSection', TestimonialsSection);
+    app.component('TestedEveryFeature', TestedEveryFeature);
     app.component('WeeklyUpdates', WeeklyUpdates);
     app.component('PricingSection', PricingSection);
     app.component('PricingDetail', PricingDetail);

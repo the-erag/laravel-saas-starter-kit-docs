@@ -77,7 +77,7 @@ People say "upgrading" as if it's one thing. In a SaaS it's three:
 | Layer | Official kit | Custom-structure boilerplate | Kit on the official structure |
 | --- | --- | --- | --- |
 | Laravel framework | `composer update`, follow the upgrade guide | Same, but may wait on the boilerplate's support | Same as the official kit |
-| Starter kit code | No updates; you own it | Depends on the vendor | We bring relevant upstream changes over in the weekly updates |
+| Starter kit code | No updates; you own it | Depends on the vendor | We bring relevant upstream changes over as soon as they're ready |
 | SaaS features | You build and maintain them | Vendor updates (package or merge) | Vendor updates (usually a git merge) |
 
 The framework layer is the same everywhere: you bump versions and fix what breaks. The other two layers are where the choice shows.
@@ -108,7 +108,7 @@ SaaS Laravel is built on Laravel's official starter kits. Here's what that means
 - The Inertia kits keep the official frontend layout: `resources/js/pages`, `components/ui` with shadcn-vue, shadcn/ui or shadcn-svelte, and the layouts folder.
 - Auth is Laravel Fortify, as in the official kits, with two-factor and passkeys.
 - The Inertia kits use Wayfinder for typed routes. The Livewire kit uses Livewire 4 and Flux UI (free).
-- It's on Laravel 13. We bring relevant upstream changes over in the weekly updates, and you get them through a normal `git merge upstream/main`.
+- It's on Laravel 13. We bring relevant upstream changes over as soon as they're ready, and you get them through a normal `git merge upstream/main`.
 
 **What we add, and why:**
 

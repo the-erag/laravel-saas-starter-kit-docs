@@ -25,6 +25,8 @@ lastUpdated: false
 
 <CustomizeEverything />
 
+<TestedEveryFeature />
+
 <ThreeFrameworksOneBackend />
 
 <PaymentGateway />

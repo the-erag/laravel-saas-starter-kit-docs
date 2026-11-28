@@ -12,7 +12,7 @@ import { formatPrice, kitPriceList, site } from '../../../site';
       <p class="pricing-block-title">Start from a kit that already has this foundation</p>
       <p class="pricing-block-text">
         SaaS Laravel is a one-time payment: {{ kitPriceList }} for one kit, or {{ formatPrice(site.bundlePrice) }} for all four.
-        You get lifetime access to the repository and the weekly updates.
+        You get lifetime access to the repository, major updates first and weekly bug fixes.
       </p>
     </div>
     <a class="sl-btn sl-btn--primary pricing-block-btn" href="/pricing.html">See pricing</a>

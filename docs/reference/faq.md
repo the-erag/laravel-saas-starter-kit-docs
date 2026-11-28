@@ -75,7 +75,7 @@ The Vue kit is $55, React is $69, Svelte is $59 and Livewire is $49. The All Sta
 
 ### Is it a subscription?
 
-No. You pay once and get lifetime access, with updates every week.
+No. You pay once and get lifetime access. Major updates ship as soon as they're ready, and small fixes every week.
 
 ### How do I pay?
 
@@ -91,7 +91,7 @@ Access to all four kit repositories: Vue, React, Svelte and Livewire.
 
 ### How do I get updates?
 
-We push updates to your kit repository every week. Add it as your `upstream` remote and merge them in. See [Updates](/docs/purchase/updates).
+Major updates are pushed to your kit repository as soon as they're ready, and small fixes and bug fixes every week. Add it as your `upstream` remote and merge them in. See [Updates](/docs/purchase/updates).
 
 ### Where do I get help?
 

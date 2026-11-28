@@ -129,7 +129,7 @@ cd svelte
 ```
 
 **Keep updates easy**
-Rename the kit remote to `upstream` straight away and push to your own repository as `origin`. Weekly updates then come down to a simple merge. See [Updates](https://saas-laravel.com/docs/purchase/updates.html).
+Rename the kit remote to `upstream` straight away and push to your own repository as `origin`. Updates then come down to a simple merge. See [Updates](https://saas-laravel.com/docs/purchase/updates.html).
 
 ```bash
 git remote rename origin upstream
@@ -5905,7 +5905,7 @@ If you buy the **All Starter Kits** bundle, you get access to all three.
 
 ## What you get
 
-You get the full source of the kit: the Laravel backend plus the frontend for your framework. Access is for life, weekly updates are pushed to the same repository, and there's no recurring subscription.
+You get the full source of the kit: the Laravel backend plus the frontend for your framework. Access is for life, updates are pushed to the same repository (major updates first, small fixes every week), and there's no recurring subscription.
 
 ## How access is granted
 
@@ -5950,16 +5950,16 @@ URL: https://saas-laravel.com/docs/purchase/updates.html
 
 # Updates
 
-Your purchase includes **lifetime access with weekly updates**. You pay once; there's no subscription.
+Your purchase includes **lifetime access with every update**: major updates ship as soon as they're ready, and small fixes and bug fixes every week. You pay once; there's no subscription.
 
 ## How updates are delivered
 
 ```text
-Weekly updates → your kit repository (main) → your upstream/main → merge into your project
+Major updates and weekly fixes → your kit repository (main) → your upstream/main → merge into your project
 ```
 
 - Every update is pushed to your kit repository (`saas-laravel-starter-kit-vue`, `-react` or `-svelte`).
-- We publish updates weekly, and the `main` branch of your kit repository always has the latest version.
+- Major updates ship as soon as they're ready and small fixes every week, and the `main` branch of your kit repository always has the latest version.
 - The [Release Notes](https://saas-laravel.com/releases.html) page lists what changed in each update.
 - If you'd like a notification, watch the repository on GitHub (**Watch → Custom → Releases/All activity**).
 
@@ -6490,7 +6490,7 @@ The Vue kit is $55, React is $69, Svelte is $59 and Livewire is $49. The All Sta
 
 ### Is it a subscription?
 
-No. You pay once and get lifetime access, with updates every week.
+No. You pay once and get lifetime access. Major updates ship as soon as they're ready, and small fixes every week.
 
 ### How do I pay?
 
@@ -6506,7 +6506,7 @@ Access to all three kit repositories: Vue, React and Svelte.
 
 ### How do I get updates?
 
-We push updates to your kit repository every week. Add it as your `upstream` remote and merge them in. See [Updates](https://saas-laravel.com/docs/purchase/updates.html).
+Major updates are pushed to your kit repository as soon as they're ready, and small fixes and bug fixes every week. Add it as your `upstream` remote and merge them in. See [Updates](https://saas-laravel.com/docs/purchase/updates.html).
 
 ### Where do I get help?
 

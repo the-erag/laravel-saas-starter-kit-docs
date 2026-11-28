@@ -28,7 +28,7 @@ const savings = computed(() => planKits.value.reduce((total, kit) => total + kit
         <div class="detail-meta">
           <span class="detail-amount">{{ formatPrice(plan.price) }}</span>
           <span class="sl-badge sl-badge--brand detail-badge"><SlIcon name="infinity" :size="13" /> Lifetime access</span>
-          <span class="sl-badge sl-badge--success detail-badge"><SlIcon name="refresh" :size="13" /> Weekly updates</span>
+          <span class="sl-badge sl-badge--success detail-badge"><SlIcon name="refresh" :size="13" /> Major updates first</span>
           <span v-if="isBundle && savings > 0" class="sl-badge sl-badge--warning detail-badge">Save {{ formatPrice(savings) }}</span>
         </div>
         <p class="detail-note">{{ site.paymentNote }}</p>
@@ -80,7 +80,7 @@ const savings = computed(() => planKits.value.reduce((total, kit) => total + kit
         <section class="block">
           <h2 class="block-title"><SlIcon name="refresh" :size="20" /> Update policy</h2>
           <p class="sl-text">
-            We push updates to the kit {{ isBundle ? 'repositories' : 'repository' }} every week. You pull them into your own
+            Major updates are pushed to the kit {{ isBundle ? 'repositories' : 'repository' }} as soon as they're ready, and small fixes and bug fixes every week. You pull them into your own
             project when you're ready, and nothing in your app changes until you merge. Updates are included for life, with
             no renewal fee. <a class="sl-link" href="/docs/purchase/updates.html">How updates work →</a>
           </p>
@@ -112,7 +112,7 @@ const savings = computed(() => planKits.value.reduce((total, kit) => total + kit
           <p class="summary-price">{{ formatPrice(plan.price) }} <small>one-time</small></p>
           <ul class="sl-checklist summary-list">
             <li><SlIcon name="check" :size="16" class="check" />Lifetime access</li>
-            <li><SlIcon name="check" :size="16" class="check" />Weekly updates</li>
+            <li><SlIcon name="check" :size="16" class="check" />Major updates first, weekly fixes</li>
             <li v-for="benefit in plan.benefits" :key="benefit"><SlIcon name="check" :size="16" class="check" />{{ benefit }}</li>
           </ul>
           <a class="sl-btn sl-btn--primary sl-btn--block" :href="plan.sponsorUrl" target="_blank" rel="noopener">

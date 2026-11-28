@@ -46,7 +46,7 @@ The core is multi-tenancy with stancl/tenancy in multi-database mode. Each tenan
 
 Around that you get Fortify auth (two-factor, passkeys, email verification), spatie roles and permissions, signed invitations, in-app notifications, 17 languages, and per-tenant maintenance mode and suspension.
 
-What it doesn't include is billing. That's a deliberate choice: you might want Stripe, Paddle, Lemon Squeezy or a regional provider, and we didn't want to pick for you. It's a one-time payment with lifetime access to the private repository and weekly updates. See the [pricing page](/pricing.html) for current prices.
+What it doesn't include is billing. That's a deliberate choice: you might want Stripe, Paddle, Lemon Squeezy or a regional provider, and we didn't want to pick for you. It's a one-time payment with lifetime access to the private repository, major updates first and weekly bug fixes. See the [pricing page](/pricing.html) for current prices.
 
 ## SaaS Laravel vs Laravel Spark side by side
 
@@ -59,7 +59,7 @@ What it doesn't include is billing. That's a deliberate choice: you might want S
 | **Admin for your staff** | Not included | Central app for tenants, domains and admins |
 | **Frontend** | Its own portal UI, next to any frontend | Vue, React, Svelte or Livewire |
 | **How you get it** | Composer package | Private GitHub repository, code in your app |
-| **Updates** | One year per license | Lifetime access, weekly updates |
+| **Updates** | One year per license | Lifetime access, major updates first, weekly fixes |
 | **Projects** | One app ($99) or unlimited ($199) | Unlimited projects for you or clients |
 
 The table makes the point clearer than any paragraph: on billing, auth, tenancy and staff admin, one has what the other lacks.

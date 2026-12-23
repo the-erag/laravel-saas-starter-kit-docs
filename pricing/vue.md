@@ -1,6 +1,6 @@
 ---
-title: "Vue Starter Kit Pricing ($55 One-Time)"
-description: "Get the Laravel Vue SaaS starter kit for a one-time $55 payment: full source code, lifetime access, major updates first, weekly fixes."
+title: "Vue Starter Kit Pricing ($30 One-Time)"
+description: "Get the Laravel Vue SaaS starter kit for a one-time $30 payment: full source code, lifetime access, major updates first, weekly fixes."
 layout: page
 sidebar: false
 aside: false

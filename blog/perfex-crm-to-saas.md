@@ -213,6 +213,6 @@ Perfex CRM Next, sold on perfexcrm.com, is built on Laravel and Livewire. Perfex
 
 ## Build a CRM you own
 
-If you want to sell a CRM to many businesses, build one you own outright. Writing the spec is the hard part, and that's work you'd do for any product. The kit gives you a database per tenant, sign-in, roles, menus, 17 languages and tenant-aware files and queues, so your agent spends its time on CRM features. It's a one-time purchase from $49, with major updates first and weekly bug fixes. See the [pricing page](/pricing.html).
+If you want to sell a CRM to many businesses, build one you own outright. Writing the spec is the hard part, and that's work you'd do for any product. The kit gives you a database per tenant, sign-in, roles, menus, 17 languages and tenant-aware files and queues, so your agent spends its time on CRM features. It's a one-time purchase from $25, with major updates first and weekly bug fixes. See the [pricing page](/pricing.html).
 
 <BlogPostCta title="A tenant-first base for your own CRM" text="SaaS Laravel gives every customer their own database, with auth, roles, menus and languages in place. Write your CRM spec and let your AI agent build it module by module." />

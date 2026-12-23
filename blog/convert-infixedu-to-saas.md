@@ -200,6 +200,6 @@ It depends on how many modules you port. The core (students, academics, exams, f
 
 ## Building it on SaaS Laravel
 
-Once the license question is settled, SaaS Laravel gives you what every school needs on day one: a database and subdomain per school, separate central and tenant sign-in, roles and permissions, database-driven menus and 17 languages. Your agent spends its time on school logic, and you spend yours reviewing it. Kits are one-time purchases from $49; see the [pricing page](/pricing.html).
+Once the license question is settled, SaaS Laravel gives you what every school needs on day one: a database and subdomain per school, separate central and tenant sign-in, roles and permissions, database-driven menus and 17 languages. Your agent spends its time on school logic, and you spend yours reviewing it. Kits are one-time purchases from $25; see the [pricing page](/pricing.html).
 
 <BlogPostCta title="A database per school, from the start" text="SaaS Laravel ships database-per-tenant multi-tenancy, Fortify auth, roles, permissions and 17 languages in Vue, React, Svelte or Livewire, ready for your school modules." />

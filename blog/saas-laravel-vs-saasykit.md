@@ -76,7 +76,7 @@ SaaS Laravel doesn't include billing. That's on purpose, so you can pick Stripe,
 Both are one-time payments with no subscription.
 
 - **SaaSykit:** "Pay once, build unlimited projects", with lifetime updates on every plan. Prices are "+ VAT (if applicable)". The FAQ says it's updated to follow new Laravel and Filament versions, and that refunds are not typically offered once you have repository access. A Black Friday sale was running when we checked, so we're not quoting numbers. See [their pricing page](https://saasykit.com).
-- **SaaS Laravel:** as of November 2026, $49 for Livewire, $55 for Vue, $59 for Svelte, $69 for React, or $139 for all four. Lifetime access to the private repository, major updates first, weekly bug fixes, unlimited projects for yourself or clients, no resale of the source. No refunds, because the code is delivered on payment. Updates are pulled with git, with the kit as `upstream`: see [Updates](/docs/purchase/updates.html).
+- **SaaS Laravel:** as of December 2026, $29 for Livewire, $30 for Vue, $25 for Svelte, $33 for React, or $69 for all four. Lifetime access to the private repository, major updates first, weekly bug fixes, unlimited projects for yourself or clients, no resale of the source. No refunds, because the code is delivered on payment. Updates are pulled with git, with the kit as `upstream`: see [Updates](/docs/purchase/updates.html).
 
 ## Side by side
 

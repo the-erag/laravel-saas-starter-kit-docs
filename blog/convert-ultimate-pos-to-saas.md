@@ -227,6 +227,6 @@ Check and decrement stock inside one database transaction and lock the stock row
 
 ## Start your Ultimate POS SaaS
 
-Moving a POS onto a tenant-first base is real work, and you'll spend most of it reviewing stock logic and testing at the counter. The kit gives you sign-in, roles, menus, 17 languages, tenant-aware files and queues, and a database per business from the start. It's a one-time purchase from $49, with major updates first and weekly bug fixes, and the details are on the [pricing page](/pricing.html).
+Moving a POS onto a tenant-first base is real work, and you'll spend most of it reviewing stock logic and testing at the counter. The kit gives you sign-in, roles, menus, 17 languages, tenant-aware files and queues, and a database per business from the start. It's a one-time purchase from $25, with major updates first and weekly bug fixes, and the details are on the [pricing page](/pricing.html).
 
 <BlogPostCta title="A database per business, ready for your POS" text="SaaS Laravel gives every customer their own database, with roles, menus, languages and tenant-aware queues already in place. Point your AI agent at it and port Ultimate POS one module at a time." />

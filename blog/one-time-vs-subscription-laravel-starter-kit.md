@@ -87,13 +87,13 @@ Source code can't be "returned", so refunds are usually limited. SaaSykit says r
 
 ## Total cost over one to three years
 
-These are license costs only, from regular listed prices as of November 2026. Several sites were running sales when we checked; we use the regular price they show next to the sale price. We left out Larafast, because its own pages disagreed on the price.
+These are license costs only, from regular listed prices as of November 2026 (SaaS Laravel: December 2026). Several sites were running sales when we checked; we use the regular price they show next to the sale price. We left out Larafast, because its own pages disagreed on the price.
 
 | Option | Year 1 | After 3 years |
 | --- | --- | --- |
 | **Official kits, Wave, Electrik** | $0 | $0 |
-| **SaaS Laravel, one kit** | $49 to $69 | $49 to $69 |
-| **SaaS Laravel, all four kits** | $139 | $139 |
+| **SaaS Laravel, one kit** | $25 to $33 | $25 to $33 |
+| **SaaS Laravel, all four kits** | $69 | $69 |
 | **Laravel Spark, one project** | $99 | $99, plus renewals if you want updates (price not listed) |
 | **Laravel Spark, unlimited** | $199 | $199, plus renewals if you want updates (price not listed) |
 | **SaaSykit** | $239 regular price | $239 |
@@ -108,7 +108,7 @@ A few notes on reading this:
 - **[Tenancy for Laravel](https://tenancyforlaravel.com/saas-boilerplate/)** lists Standard at $299 and Enterprise at $499 as previous prices next to lower current ones. Enterprise is listed for companies with more than $60k annual revenue.
 - **[JetShip](https://demos.themeselection.com/jetship-laravel-starter-kit/)** lists Pro at $250 and Teams at $415 as regular prices, with a discount "for First 100 Customers" when we checked.
 - **Spark per project adds up.** Three apps on the single-project tier is 3 × $99 = $297 in year one, more than the $199 unlimited tier.
-- **SaaS Laravel's bundle** costs $139, which is $93 less than the $232 you'd pay for the four kits separately. Single kits are Livewire $49, Vue $55, Svelte $59 and React $69.
+- **SaaS Laravel's bundle** costs $69, which is $48 less than the $117 you'd pay for the four kits separately. Single kits are Livewire $29, Vue $30, Svelte $25 and React $33.
 - **Spark and SaaS Laravel do different jobs.** Spark is billing; SaaS Laravel is the app foundation without billing. Putting them in one table compares license models, not features. We cover that in [SaaS Laravel vs Laravel Spark](/blog/saas-laravel-vs-laravel-spark.html).
 
 The bigger cost isn't on this table. It's the time you spend building what a kit leaves out, and the time you spend removing what you don't need. Our post on [the cost to build a Laravel SaaS](/blog/cost-to-build-laravel-saas.html) looks at that side.
@@ -144,7 +144,7 @@ It depends on the kit. SaaS Laravel allows unlimited projects for you or your cl
 
 ## Where SaaS Laravel fits
 
-SaaS Laravel is a one-time payment from $49 for one kit or $139 for all four, with lifetime access to the private repository, major updates first, weekly bug fixes and unlimited projects. You get database-per-tenant [multi-tenancy](/docs/core/multi-tenancy.html), Fortify auth, roles and invitations in [Vue](/kits/vue.html), [React](/kits/react.html), [Svelte](/kits/svelte.html) or [Livewire](/kits/livewire.html).
+SaaS Laravel is a one-time payment from $25 for one kit or $69 for all four, with lifetime access to the private repository, major updates first, weekly bug fixes and unlimited projects. You get database-per-tenant [multi-tenancy](/docs/core/multi-tenancy.html), Fortify auth, roles and invitations in [Vue](/kits/vue.html), [React](/kits/react.html), [Svelte](/kits/svelte.html) or [Livewire](/kits/livewire.html).
 
 It's not the cheapest option: the official kits and Wave are free. And it doesn't include billing (the [Stripe billing guide](/blog/laravel-saas-stripe-billing.html) shows how to add it), so if you want subscriptions in the box, a kit that bundles them may be better value for you. Compare the options in our [Laravel SaaS starter kits comparison](/blog/best-laravel-saas-starter-kits.html), and see the [pricing page](/pricing.html) for current prices.
 

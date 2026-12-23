@@ -55,9 +55,9 @@ export interface Plan {
 
 const githubOwner = 'https://github.com/the-erag';
 
-export const prices = { vue: 55, react: 69, svelte: 59, livewire: 49, bundle: 139 } as const;
+export const prices = { vue: 30, react: 33, svelte: 25, livewire: 29, bundle: 69 } as const;
 
-const sponsorTier = (tierId: number): string => `https://github.com/sponsors/eramitgupta/sponsorships?tier_id=${tierId}`;
+const sponsorTier = (tierId: number): string => `https://github.com/sponsors/the-erag/sponsorships?tier_id=${tierId}`;
 
 export const bundleSavings = prices.vue + prices.react + prices.svelte + prices.livewire - prices.bundle;
 
@@ -70,7 +70,7 @@ export const site = {
   description:
     'Laravel 13 SaaS starter kits for Vue, React, Svelte and Livewire with database-per-tenant multi-tenancy, auth, roles and permissions. Lifetime access, major updates first.',
   themeColor: '#4f46e5',
-  sponsorUrl: 'https://github.com/sponsors/eramitgupta',
+  sponsorUrl: 'https://github.com/sponsors/the-erag',
   githubProfile: githubOwner,
   company: {
     name: 'ERAG',
@@ -356,7 +356,7 @@ export const plans: Record<PlanKey, Plan> = {
     name: 'Vue Starter Kit',
     price: prices.vue,
     href: '/pricing/vue.html',
-    sponsorUrl: sponsorTier(677489),
+    sponsorUrl: sponsorTier(701604),
     frameworks: ['vue'],
     tagline: 'Laravel SaaS backend + Vue 3.5 frontend.',
     benefits: ['Vue 3.5, TypeScript & shadcn-vue', 'Multi-tenancy, auth, roles & permissions', 'Access to the Vue kit repository'],
@@ -367,7 +367,7 @@ export const plans: Record<PlanKey, Plan> = {
     name: 'React Starter Kit',
     price: prices.react,
     href: '/pricing/react.html',
-    sponsorUrl: sponsorTier(677486),
+    sponsorUrl: sponsorTier(701606),
     frameworks: ['react'],
     tagline: 'Laravel SaaS backend + React 19 frontend.',
     benefits: ['React 19, TypeScript & shadcn/ui', 'Multi-tenancy, auth, roles & permissions', 'Access to the React kit repository'],
@@ -378,7 +378,7 @@ export const plans: Record<PlanKey, Plan> = {
     name: 'Svelte Starter Kit',
     price: prices.svelte,
     href: '/pricing/svelte.html',
-    sponsorUrl: sponsorTier(677494),
+    sponsorUrl: sponsorTier(701605),
     frameworks: ['svelte'],
     tagline: 'Laravel SaaS backend + Svelte 5 frontend.',
     benefits: ['Svelte 5 runes, TypeScript & shadcn-svelte', 'Multi-tenancy, auth, roles & permissions', 'Access to the Svelte kit repository'],
@@ -389,7 +389,7 @@ export const plans: Record<PlanKey, Plan> = {
     name: 'Livewire Starter Kit',
     price: prices.livewire,
     href: '/pricing/livewire.html',
-    sponsorUrl: sponsorTier(677478),
+    sponsorUrl: sponsorTier(701603),
     frameworks: ['livewire'],
     tagline: 'Laravel SaaS backend + Livewire 4 frontend.',
     benefits: ['Livewire 4, Blade, Alpine.js & Flux UI', 'Multi-tenancy, auth, roles & permissions', 'Access to the Livewire kit repository'],
@@ -400,7 +400,7 @@ export const plans: Record<PlanKey, Plan> = {
     name: 'All Starter Kits',
     price: prices.bundle,
     href: '/pricing/all-kits.html',
-    sponsorUrl: sponsorTier(677482),
+    sponsorUrl: sponsorTier(701607),
     frameworks: ['vue', 'react', 'svelte', 'livewire'],
     tagline: 'All four kits together, one payment.',
     benefits: ['The Vue, React, Svelte and Livewire kits', 'Access to all four kit repositories', `$${bundleSavings} less than buying them one by one`],

@@ -82,7 +82,7 @@ If each customer is a company with its own users, the question isn't "which bill
 
 [SaaS Laravel](/) is our kit, so here's what it is and isn't. It's a set of Laravel 13 starter kits built around multi-tenancy with stancl/tenancy: **a separate database per tenant**, each tenant on its own subdomain, with central and tenant contexts and separate guards. On top of that it has Fortify auth (including two-factor and passkeys), spatie roles and permissions, signed invitations, a permission-aware menu builder, per-user languages, and per-tenant maintenance mode and suspension. The backend is the same in every kit; you pick **Vue, React or Svelte** (Inertia v3 with shadcn components) or **Livewire 4** with Flux UI.
 
-What it doesn't include is billing. That's on purpose, so you can choose Stripe, Paddle or a regional provider, but it means it's not a drop-in Spark replacement. You'd add Cashier (or Spark itself) yourself. As of November 2026 it's a one-time payment from $49 per kit, or $139 for all four, with lifetime access, major updates first, weekly bug fixes and unlimited projects. See the [pricing page](/pricing.html).
+What it doesn't include is billing. That's on purpose, so you can choose Stripe, Paddle or a regional provider, but it means it's not a drop-in Spark replacement. You'd add Cashier (or Spark itself) yourself. As of December 2026 it's a one-time payment from $25 per kit, or $69 for all four, with lifetime access, major updates first, weekly bug fixes and unlimited projects. See the [pricing page](/pricing.html).
 
 **Good for:** B2B products where customers expect their data kept separately, and teams that want to choose their own frontend and payment provider.
 

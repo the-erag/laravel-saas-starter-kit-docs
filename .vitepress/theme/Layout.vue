@@ -5,7 +5,6 @@ import { computed } from 'vue';
 import { site } from '../site';
 import BlogRelated from './components/BlogRelated.vue';
 import CopyPageMenu from './components/CopyPageMenu.vue';
-import NotFound from './components/NotFound.vue';
 import SiteFooter from './components/SiteFooter.vue';
 
 const { frontmatter, page } = useData();
@@ -27,9 +26,6 @@ const markdownUrl = computed(() => `${site.docsRawBase}/${page.value.relativePat
     </template>
     <template #doc-after>
       <BlogRelated v-if="isBlogPost" />
-    </template>
-    <template #not-found>
-      <NotFound />
     </template>
     <template #layout-bottom>
       <SiteFooter v-if="isMarketingPage" />

@@ -44,15 +44,13 @@ import PricingBlock from './components/doc/PricingBlock.vue';
 import RelatedPages from './components/doc/RelatedPages.vue';
 import HostingCostCalculator from './components/tools/HostingCostCalculator.vue';
 import TenancyQuiz from './components/tools/TenancyQuiz.vue';
-import { keepServerPage } from './keep-server-page';
 import Layout from './Layout.vue';
 import './style.css';
 
 export default {
   extends: DefaultTheme,
   Layout,
-  enhanceApp({ app, router }) {
-    keepServerPage(router);
+  enhanceApp({ app }) {
     // Docs page building blocks (see components/doc).
     app.component('CompareColumns', CompareColumns);
     app.component('DocDone', DocDone);

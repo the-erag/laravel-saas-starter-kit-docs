@@ -49,6 +49,7 @@ withDefaults(defineProps<{ primary?: boolean }>(), { primary: false });
             <li v-for="benefit in plans[key].benefits" :key="benefit">
               <SlIcon name="check" :size="16" class="plan-check" />{{ benefit }}
             </li>
+            <li><SlIcon name="check" :size="16" class="plan-check" />Automatic repository invite after payment</li>
           </ul>
           <div class="plan-actions">
             <a

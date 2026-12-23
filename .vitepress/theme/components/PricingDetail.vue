@@ -114,6 +114,7 @@ const savings = computed(() => planKits.value.reduce((total, kit) => total + kit
             <li><SlIcon name="check" :size="16" class="check" />Lifetime access</li>
             <li><SlIcon name="check" :size="16" class="check" />Major updates first, weekly fixes</li>
             <li v-for="benefit in plan.benefits" :key="benefit"><SlIcon name="check" :size="16" class="check" />{{ benefit }}</li>
+            <li><SlIcon name="check" :size="16" class="check" />Automatic repository invite after payment</li>
           </ul>
           <a class="sl-btn sl-btn--primary sl-btn--block" :href="plan.sponsorUrl" target="_blank" rel="noopener">
             <SlIcon name="github" :size="16" /> Buy on GitHub Sponsors
